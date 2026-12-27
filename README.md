@@ -1,55 +1,41 @@
-# Hi, I'm [Your Name]
+# Hi, I'm [sagar samrat] 👋
 
-Software Engineer focused on building scalable backend systems, distributed architectures, and reliable developer tools.
-
-**Core Stack:** Python · C++ · Go · Docker · Kubernetes · PostgreSQL · AWS · Linux · Git
+Software Developer passionate about building clean, reliable applications and solving real-world problems.
 
 ---
 
-## About Me
-
-* **Current Focus:** Designing high-throughput services, optimizing system performance, and contributing to open-source tools.
-* **Engineering Principles:** Clean architecture, automated testing, observability, and clear documentation.
-* **Open to:** Software Engineering roles and technical collaborations.
-
----
-
-## Featured Projects
-
-### 1. Distributed Task Queue Engine
-High-throughput background job scheduler built for fault tolerance and horizontal scalability.
-* **Tech Stack:** Go, Redis, Docker, Prometheus
-* **Highlights:** Atomic job claiming, exponential retry backoff, dead-letter queues, and real-time metrics.
-* **Repository:** `github.com/YOUR_USERNAME/distributed-task-queue`
-
-### 2. Real-Time Log Analytics Pipeline
-Low-latency log ingestion and query engine capable of processing high-volume event streams.
-* **Tech Stack:** Python, Kafka, ClickHouse, Kubernetes
-* **Highlights:** Schema validation, partitioned storage, and sub-second analytical queries.
-* **Repository:** `github.com/YOUR_USERNAME/log-analytics-pipeline`
-
-### 3. CLI System Monitor & Diagnostic Tool
-Lightweight cross-platform command-line utility for tracking CPU, memory, disk I/O, and network bottlenecks.
-* **Tech Stack:** C++, Python, Linux System Calls
-* **Highlights:** Zero external runtime dependencies, low memory footprint, and JSON/CSV export modes.
-* **Repository:** `github.com/YOUR_USERNAME/cli-system-monitor`
+## 🛠️ Skills & Tools
+* **Languages:** Python, C, C++, JavaScript, TypeScript
+* **Frameworks & Tech:** React,automation ,Gen AI, Agentic AI, REST APIs, Linux, Docker
+* **Tools:** Git, GitHub, VS Code
 
 ---
 
-## Technical Skills
+## 📂 My Projects
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | Python, C++, Go, SQL, Bash |
-| **Backend & Systems** | REST APIs, gRPC, Microservices, Distributed Caching, Message Queues |
-| **Databases** | PostgreSQL, Redis, ClickHouse, MongoDB |
-| **DevOps & Cloud** | Docker, Kubernetes, AWS, GitHub Actions (CI/CD), Linux |
+### 1. [Python](https://github.com/sagarsamrat19/python-Practice.git)
+A pure Python implementation of [algorithms / data structures / core logic] focused on clean code, modularity, and optimal time complexity
+* **Tech used:** Python
+
+### 2. [Native](https://github.com/YOUR_USERNAME/project-2,https://github.com/sagarsamrat19/python-Practice.git,https://github.com/sagarsamrat19/python-assignments.git)
+A high-performance C++ codebase implementing [core logic / data structures / system utility] using modern C++17 and STL with low memory overhead and Data strcuture.
+* **Tech used:** C++,C, embeded C,Linux,Embeded
+
+### 3. [OOP](https://github.com/sagarsamrat19/java-program.git)
+A strictly typed TypeScript implementation of [core logic / engine / algorithms] emphasizing clean architecture and compile-time safety
+* **Tech used:** JavaScript,Java,Angular
 
 ---
 
-## Connect With Me
+## 📊 My GitHub Stats
+<p align="left">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-* **GitHub:** `github.com/YOUR_USERNAME`
-* **LinkedIn:** `linkedin.com/in/YOUR_LINKEDIN`
-* **Portfolio:** `yourportfolio.dev`
-* **Email:** `youremail@example.com`
+---
+
+## 📫 Contact Me
+* **GitHub:** [github.com/sagarsamrat19](https://github.com/sagarsamrat19)
+* **LinkedIn:** [linkedin.com/in/sagarbsamrat](https://linkedin.com/in/YOUR_LINKEDIN)
+* **Email:** sagarsamart1300@gmail.com
