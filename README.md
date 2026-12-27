@@ -1,41 +1,86 @@
-# Hi, I'm sagar samrat !!!👋
+# 👋 Hi, I'm Sagar Samrat
 
-Software Developer passionate about building clean, reliable applications and solving real-world problems.
+### Python Automation Engineer | Embedded Software Developer | AI & Test Automation Enthusiast
 
----
+I am a Software Developer with 7+ years of experience in software development, embedded systems, automotive technologies, and test automation.
 
-## 🛠️ Skills & Tools
-* **Languages:** Python, C, C++, JavaScript, TypeScript
-* **Frameworks & Tech:** React,automation ,Gen AI, Agentic AI, REST APIs, Linux, Docker
-* **Tools:** Git, GitHub, VS Code
+I enjoy building scalable automation frameworks, developing Python applications, and exploring AI-powered testing solutions.
 
 ---
 
-## 📂 My Projects
+## 🚀 About Me
 
-### 1. [Python](https://github.com/sagarsamrat19/python-Practice.git)
-A pure Python implementation of [algorithms / data structures / core logic] focused on clean code, modularity, and optimal time complexity
-* **Tech used:** Python
-
-### 2. [Native](https://github.com/YOUR_USERNAME/project-2,https://github.com/sagarsamrat19/python-Practice.git,https://github.com/sagarsamrat19/python-assignments.git)
-A high-performance C++ codebase implementing [core logic / data structures / system utility] using modern C++17 and STL with low memory overhead and Data strcuture.
-* **Tech used:** C++,C, embeded C,Linux,Embeded
-
-### 3. [OOP](https://github.com/sagarsamrat19/java-program.git)
-A strictly typed TypeScript implementation of [core logic / engine / algorithms] emphasizing clean architecture and compile-time safety
-* **Tech used:** JavaScript,Java,Angular
+- 💻 Experienced in Python and Embedded Software Development.
+- 🚘 Interested in Automotive Software and Infotainment Systems.
+- 🧪 Passionate about Test Automation and Framework Development.
+- 🤖 Exploring AI, Generative AI and Agentic AI.
+- 🌱 Continuously improving my software engineering skills.
 
 ---
 
-## 📊 My GitHub Stats
-<p align="left">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+## 🛠️ Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming | Python, C, C++, JavaScript, TypeScript |
+| Automation | PyTest, Selenium, Playwright, Appium, Robot Framework |
+| Testing | API Testing, HIL Testing, BDD, TestStand |
+| Automotive | CAN, LIN, UDS, AUTOSAR, Automotive Ethernet |
+| Embedded | Embedded C, Embedded Linux, RTOS |
+| Tools | Git, GitHub, Jenkins, Jira, Postman |
 
 ---
 
-## 📫 Contact Me
-* **GitHub:** [github.com/sagarsamrat19](https://github.com/sagarsamrat19)
-* **LinkedIn:** [linkedin.com/in/sagarbsamrat](https://linkedin.com/in/YOUR_LINKEDIN)
-* **Email:** sagarsamart1300@gmail.com
+## 📂 My GitHub Repositories
+
+### 🐍 Python Development
+
+| Repository | Description |
+|---|---|
+| [python-Practice](https://github.com/sagarsamrat19/python-Practice) | Python programming practice and problem-solving |
+| [python-assignment](https://github.com/sagarsamrat19/python-assignment) | Python assignments, coding exercises and solutions |
+
+### 🧪 Automation & Testing
+
+- Python automation projects
+- Test automation frameworks
+- PyTest and Playwright experiments
+- API testing and automation
+
+### 🤖 AI & Machine Learning
+
+- AI and ML learning projects
+- Intelligent test automation
+- Generative AI experiments
+
+---
+
+## 🎯 Currently Learning
+
+- Advanced Python Internals
+- Multiprocessing and Async Programming
+- Playwright with Python
+- Advanced Automation Framework Design
+- AI Agents and Agentic AI
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sagarsamrat19&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sagarsamrat19&layout=compact&theme=tokyonight)
+
+---
+
+## 🤝 Connect With Me
+
+- GitHub: https://github.com/sagarsamrat19
+- LinkedIn: [Add your LinkedIn profile]
+
+---
+
+### 💡 My Development Philosophy
+
+**Learn Continuously | Build Consistently | Automate Intelligently | Improve Every Day**
+
