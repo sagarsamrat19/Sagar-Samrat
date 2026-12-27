@@ -1,86 +1,200 @@
-# 👋 Hi, I'm Sagar Samrat
+# 👋 Hi, I'm Sagar B. Samrat
 
-### Python Automation Engineer | Embedded Software Developer | AI & Test Automation Enthusiast
+### Software Engineer | Automotive | Embedded Systems | SDET | Python | AI/ML
 
-I am a Software Developer with 7+ years of experience in software development, embedded systems, automotive technologies, and test automation.
+**Building intelligent automation solutions, embedded software, and next-generation testing frameworks.**
 
-I enjoy building scalable automation frameworks, developing Python applications, and exploring AI-powered testing solutions.
-
----
-
-## 🚀 About Me
-
-- 💻 Experienced in Python and Embedded Software Development.
-- 🚘 Interested in Automotive Software and Infotainment Systems.
-- 🧪 Passionate about Test Automation and Framework Development.
-- 🤖 Exploring AI, Generative AI and Agentic AI.
-- 🌱 Continuously improving my software engineering skills.
+[![GitHub](https://img.shields.io/badge/GitHub-sagarsamrat19-black?logo=github)](https://github.com/sagarsamrat19)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://linkedin.com/in/sagarbsamrat)
 
 ---
 
-## 🛠️ Technical Skills
+## 👨‍💻 Professional Summary
 
-| Category | Technologies |
-|---|---|
-| Programming | Python, C, C++, JavaScript, TypeScript |
-| Automation | PyTest, Selenium, Playwright, Appium, Robot Framework |
-| Testing | API Testing, HIL Testing, BDD, TestStand |
-| Automotive | CAN, LIN, UDS, AUTOSAR, Automotive Ethernet |
-| Embedded | Embedded C, Embedded Linux, RTOS |
-| Tools | Git, GitHub, Jenkins, Jira, Postman |
+Software Engineer with **6.5+ years of experience** in Automotive Infotainment, Embedded Systems, Telecom, Software Development, Test Automation, and AI-powered testing.
+
+- Automotive software development and validation.
+- Python-based automation framework development.
+- Embedded C/C++ and Linux system programming.
+- Web, API, UI and end-to-end test automation.
+- AI-driven self-healing automation solutions.
+- CI/CD integration and test optimization.
+- Technical leadership and mentoring engineering teams.
 
 ---
 
-## 📂 My GitHub Repositories
+## 🛠️ Technical Expertise
 
-### 🐍 Python Development
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-Advanced-blue?logo=python)
+![C](https://img.shields.io/badge/C-00599C?logo=c)
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus)
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript)
+![TypeScript](https://img.shields.io/badge/TypeScript-blue?logo=typescript)
+
+### Automation & Testing
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?logo=selenium)
+![PyTest](https://img.shields.io/badge/PyTest-0A9EDC)
+![Robot Framework](https://img.shields.io/badge/Robot_Framework-black)
+![Appium](https://img.shields.io/badge/Appium-663399)
+
+### Automotive & Embedded
+- AUTOSAR, CAN, LIN, UDS
+- Automotive Ethernet, TCP/IP, SOME/IP, DoIP
+- ECU Validation, HIL Testing, Infotainment HMI
+- Embedded Linux, RTOS, Firmware Development
+- SPI, I2C, UART
+
+### AI / ML & Data
+- TensorFlow, Scikit-learn, OpenCV
+- NumPy, Pandas, Computer Vision
+- Generative AI, AI Agents
+- Self-Healing Test Automation
+
+### DevOps & Tools
+- Git, GitHub, Jenkins, GitHub Actions, Docker
+- MongoDB, MySQL, PostgreSQL, SQLite
+- Jira, Zephyr, ALM Octane, Confluence
+- Linux, Windows, Bash, PowerShell
+
+---
+
+## 🚀 Featured Projects
+
+### 1. AI-Powered Self-Healing Automation Framework
+**Technologies:** Python, Selenium, Appium, Scikit-learn, Jenkins
+
+- AI-based locator recovery.
+- Automotive infotainment HMI validation.
+- Endurance and stability testing.
+- CAN simulator integration.
+- Reduced test maintenance effort.
+
+### 2. Ford Cluster Automation Framework
+**Technologies:** Python, NI TestStand, Behave, Jenkins
+
+- Automated cluster and HMI validation.
+- Python BDD automation integration.
+- Automated regression execution.
+- CI/CD integration and test reporting.
+- 94% coverage as described in project achievements.
+
+### 3. Playwright Enterprise Web Automation
+**Technologies:** Python, Playwright, PyTest, Jenkins
+
+- Login and authentication workflows.
+- Session management and timeout validation.
+- Dashboard and admin panel testing.
+- File upload and download validation.
+- Cross-browser automation.
+- API and UI integration testing.
+
+### 4. Automotive Ethernet Protocol Validation
+**Technologies:** Python, Scapy, Wireshark, SOME/IP, DoIP
+
+- Automotive Ethernet protocol validation.
+- SOME/IP service discovery.
+- DoIP diagnostic communication.
+- TCP/IP communication validation.
+
+### 5. AI-Driven Visual Defect Detection
+**Technologies:** Python, TensorFlow, OpenCV, CNN
+
+- HMI image-based defect detection.
+- Computer vision-based inspection.
+- Automated visual regression.
+- REST API integration.
+
+### 6. Linux Kernel & System Programming
+**Technologies:** C, C++, Linux, POSIX, IPC
+
+- Linux kernel modules.
+- Character device drivers.
+- Custom Virtual File System.
+- Multi-threaded FTP server.
+- Shared memory, semaphores and message queues.
+- Thread-safe data structures.
+
+---
+
+## 📂 GitHub Repositories
+
+### Python Development
 
 | Repository | Description |
 |---|---|
-| [python-Practice](https://github.com/sagarsamrat19/python-Practice) | Python programming practice and problem-solving |
-| [python-assignment](https://github.com/sagarsamrat19/python-assignment) | Python assignments, coding exercises and solutions |
+| [python-Practice](https://github.com/sagarsamrat19/python-Practice) | Python programming practice and problem solving |
+| [python-assignment](https://github.com/sagarsamrat19/python-assignment) | Python assignments and coding exercises |
 
-### 🧪 Automation & Testing
-
-- Python automation projects
-- Test automation frameworks
-- PyTest and Playwright experiments
-- API testing and automation
-
-### 🤖 AI & Machine Learning
-
-- AI and ML learning projects
-- Intelligent test automation
-- Generative AI experiments
+*More project repositories will be added as they are published.*
 
 ---
 
-## 🎯 Currently Learning
+## 💼 Professional Experience
 
-- Advanced Python Internals
-- Multiprocessing and Async Programming
-- Playwright with Python
-- Advanced Automation Framework Design
-- AI Agents and Agentic AI
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sagarsamrat19&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sagarsamrat19&layout=compact&theme=tokyonight)
+| Organization | Role | Domain |
+|---|---|---|
+| KPIT Technologies | Tech Lead | Ford Cluster & HMI Automation |
+| KPIT Technologies | Expert Reviewer | Automotive Infotainment |
+| Alten India | Python Automation Engineer | Stellantis HMI |
+| TCS | IT Analyst | Telecom & Automation |
+| L&T Technology Services | Senior Engineer | BMW Infotainment |
+| RF Lab Solutions | Embedded Software Developer | Embedded Firmware |
 
 ---
 
-## 🤝 Connect With Me
+## 🎓 Education
 
-- GitHub: [github.com/sagarsamrat19](https://github.com/sagarsamrat19)
-- LinkedIn: [linkedin.com/in/sagarbsamrat](https://linkedin.com/in/YOUR_LINKEDIN)
-- Email:sagarsamart1300@gmail.com
+- **M.Tech – Artificial Intelligence & Machine Learning**  
+  D.Y. Patil University, Kolhapur (2024–2026 Expected)
+
+- **B.Tech – Electronics & Communication Technology**  
+  Shivaji University, Kolhapur (2014–2018)
+
 ---
 
-### 💡 My Development Philosophy
+## 🏆 Certifications & Achievements
 
-**Learn Continuously | Build Consistently | Automate Intelligently | Improve Every Day**
+- NI TestStand Certified Developer.
+- Robot Framework and Playwright – Udemy.
+- Automotive Functional Safety (ISO 26262) – In Progress.
+- Ford cluster automation delivered ahead of schedule.
+- AI-powered self-healing automation framework adopted across additional automotive programs.
 
+---
+
+## 📈 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sagarsamrat19&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sagarsamrat19&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=sagarsamrat19&theme=tokyonight&hide_border=true)
+
+---
+
+## 📚 Currently Exploring
+
+- Advanced Python Internals and Multiprocessing.
+- Async Programming and Concurrency.
+- Playwright Advanced Automation.
+- AI Agents and Agentic AI.
+- Intelligent and Self-Healing Automation.
+- Scalable Software Architecture.
+
+---
+
+## 🤝 Let's Connect
+
+- **GitHub:** https://github.com/sagarsamrat19
+- **LinkedIn:** https://linkedin.com/in/sagarbsamrat
+- **Email:** sagarsamrat1300@gmail.com
+
+---
+
+### ⚡ Engineering Mindset
+
+**Design | Develop | Automate | Validate | Innovate**
+
+*Passionate about building reliable software and intelligent automation solutions.*
