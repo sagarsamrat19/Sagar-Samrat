@@ -11,7 +11,7 @@
 
 ## 👨‍💻 Professional Summary
 
-Software Engineer with **6.5+ years of experience** in Automotive Infotainment, Embedded Systems, Telecom, Software Development, Test Automation, and AI-powered testing.
+Software Engineer with **7.5+ years of experience** in Automotive Infotainment, Embedded Systems, Telecom, Software Development, Test Automation, and AI-powered testing.
 
 - Automotive software development and validation.
 - Python-based automation framework development.
