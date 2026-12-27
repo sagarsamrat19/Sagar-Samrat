@@ -75,9 +75,9 @@ I enjoy building scalable automation frameworks, developing Python applications,
 
 ## 🤝 Connect With Me
 
-- GitHub:** [github.com/sagarsamrat19](https://github.com/sagarsamrat19)
-- LinkedIn:** [linkedin.com/in/sagarbsamrat](https://linkedin.com/in/YOUR_LINKEDIN)
-- Email:** sagarsamart1300@gmail.com
+- GitHub: [github.com/sagarsamrat19](https://github.com/sagarsamrat19)
+- LinkedIn: [linkedin.com/in/sagarbsamrat](https://linkedin.com/in/YOUR_LINKEDIN)
+- Email:sagarsamart1300@gmail.com
 ---
 
 ### 💡 My Development Philosophy
