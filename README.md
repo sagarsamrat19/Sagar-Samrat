@@ -142,7 +142,7 @@ Software Engineer with **7.5+ years of experience** in Automotive Infotainment, 
 ## 💼 Professional Experience
 
 | Organization | Role |
-|---|---|---|
+|---|---|
 | KPIT Technologies | Tech Lead |
 | Alten India | Python  Engineer |
 | TCS | IT Analyst |
