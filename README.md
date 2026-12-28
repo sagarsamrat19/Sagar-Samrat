@@ -135,7 +135,7 @@ Software Engineer with **7.5+ years of experience** in Automotive Infotainment, 
 
 | Name | Link | Description | Short Description |
 | :--- | :--- | :--- | :--- |
-| Profile Dashboard | [sagarsamrat19](https://github.com/sagarsamrat19/sagarsamrat19) | Personal GitHub Profile Dashboard | Profile & README |
+| Profile | [sagarsamrat19](https://github.com/sagarsamrat19/sagarsamrat19) | Personal GitHub Profile Dashboard | Profile & README |
 | C Practice | [C_Programming](https://github.com/sagarsamrat19/C_Programming) | Core C programming concepts, pointers, memory management, and problem solving | C & Pointers |
 | C++ Practice | [CPP_Programing](https://github.com/sagarsamrat19/CPP_Programing) | Modern C++ concepts, OOP, STL implementations, and algorithmic exercises | C++, OOP & STL |
 | Java Practice | [Java_Program](https://github.com/sagarsamrat19/Java_Program) | Core Java fundamentals, OOP principles, collections, and coding exercises | Core Java & OOP |
