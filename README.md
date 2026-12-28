@@ -143,12 +143,11 @@ Software Engineer with **7.5+ years of experience** in Automotive Infotainment, 
 
 | Organization | Role | Domain |
 |---|---|---|
-| KPIT Technologies | Tech Lead | Ford Cluster & HMI Automation |
-| KPIT Technologies | Expert Reviewer | Automotive Infotainment |
-| Alten India | Python Automation Engineer | Stellantis HMI |
-| TCS | IT Analyst | Telecom & Automation |
-| L&T Technology Services | Senior Engineer | BMW Infotainment |
-| RF Lab Solutions | Embedded Software Developer | Embedded Firmware |
+| KPIT Technologies | Tech Lead |
+| Alten India | Python  Engineer |
+| TCS | IT Analyst |
+| L&T Technology Services | Senior Engineer | 
+| RF Lab Solutions | Embedded Software Developer | 
 
 ---
 
