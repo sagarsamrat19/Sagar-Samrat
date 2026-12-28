@@ -124,14 +124,27 @@ Software Engineer with **7.5+ years of experience** in Automotive Infotainment, 
 
 | Repository | Description |
 |---|---|
-| [Hi_I_m_Sagar_Samart](https://github.com/sagarsamrat19/sagarsamrat19) | Personal GitHub Profile Dashboard | github-profile, readme |
-|c-programming-practice|(https://github.com/sagarsamrat19/C_Programming)|Core C programming concepts, pointers, memory management, and problem solving| memory management, and problem solving	c, c-programming, pointers, problem-solving ,dsa|
+<!-- | [Hi_I_m_Sagar_Samart](https://github.com/sagarsamrat19/sagarsamrat19) | Personal GitHub Profile Dashboard | github-profile, readme |
+|c-programming-practice|(https://github.com/sagarsamrat19/C_Programming) |Core C programming concepts pointers memory management and problem solving| memory management  and problem solving	c c-programming pointers problem-solving dsa|
 |cpp-programming-practice|(https://github.com/sagarsamrat19/CPP_Programing)|Modern C++ concepts, OOP, STL implementations, and algorithmic exercises|cpp, cplusplus, oop, stl, dsa|
 |java-programming-practice|(https://github.com/sagarsamrat19/Java_Program.git)|Core Java fundamentals, OOP principles, collections, and coding exercises|java, core-java, oop, collections|
 | [Python_Lernings](https://github.com/sagarsamrat19/python-Practice) | Python programming practice and problem solving | python, problem-solving, dsa| python, automation, scripts|
 | [Python_Assignments](https://github.com/sagarsamrat19/python-assignment) |Structured Python assignments and practical automation scripts | python, basics|
 |motor-app-robot-automation|()|Automated motor control testing framework using Robot Framework and TypeScript|robot-framework, typescript, automotive|
-|customized-data-structures|()|Custom implementations of standard data structures in C, C++, Java, and Python|data-structures, cpp, java, python|
+|customized-data-structures|()|Custom implementations of standard data structures in C, C++, Java, and Python|data-structures, cpp, java, python| -->
+
+| Name | Link | Description | Short Description |
+| :--- | :--- | :--- | :--- |
+| Profile Dashboard | [sagarsamrat19](https://github.com/sagarsamrat19/sagarsamrat19) | Personal GitHub Profile Dashboard | Profile & README |
+| C Practice | [C_Programming](https://github.com/sagarsamrat19/C_Programming) | Core C programming concepts, pointers, memory management, and problem solving | C & Pointers |
+| C++ Practice | [CPP_Programing](https://github.com/sagarsamrat19/CPP_Programing) | Modern C++ concepts, OOP, STL implementations, and algorithmic exercises | C++, OOP & STL |
+| Java Practice | [Java_Program](https://github.com/sagarsamrat19/Java_Program) | Core Java fundamentals, OOP principles, collections, and coding exercises | Core Java & OOP |
+| Python Practice | [Python_Lernings](https://github.com/sagarsamrat19/Python_Lernings) | Python programming practice and problem solving | Python & DSA |
+| Python Assignments | [Python_Assignment_1](https://github.com/sagarsamrat19/Python_Assignment_1) | Structured Python assignments and practical automation scripts | Python Scripts |
+| Motor Robot App | [Motor_APP_Robot](https://github.com/sagarsamrat19/Motor_APP_Robot) | Automated motor control testing framework using Robot Framework and TypeScript | Robot & TypeScript |
+| Data Structures | [Customized_Data_Structures](https://github.com/sagarsamrat19/Customized_Data_Structures) | Custom implementations of standard data structures in C, C++, Java, and Python | Multi-Language DSA |
+
+
 
 
 
