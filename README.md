@@ -210,6 +210,7 @@ Software Engineer with **7.5+ years of experience** in Automotive Infotainment, 
 - **GitHub:** https://github.com/sagarsamrat19
 - **LinkedIn:** https://linkedin.com/in/sagarbsamrat
 - **Email:** sagarsamrat1300@gmail.com
+- **Phone:** +91 7057008208
 
 ---
 
